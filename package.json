@@ -1,0 +1,24 @@
+{
+  "name": "matching-ts",
+  "version": "1.0.0",
+  "description": "Ranked dating matches with Postgres, pgvector and PostGIS",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/**/*.test.ts",
+    "demo": "tsx demo.ts"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "pg": "^8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/pg": "^8.20.0",
+    "tsx": "^4.23.5",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "types": "dist/matching.d.ts"
+}
